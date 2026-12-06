@@ -1,8 +1,0 @@
-streamlit>=1.40
-numpy
-pandas
-plotly
-joblib
-scikit-learn==1.9.0
-pytesseract
-Pillow
